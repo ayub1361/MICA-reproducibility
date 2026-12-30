@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+models*/
+results_*/
+log_*
+*.png
+*.pdf
+runs/

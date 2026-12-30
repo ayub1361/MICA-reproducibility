@@ -1,0 +1,2 @@
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Philadelphia --slack 0.0 --policies offline,offline_dev --deltas 0.02,0.05,0.1 --unavail 0.3 --out runs/O_off_dyn30_phl.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Tampa --slack 0.145255 --policies offline,offline_dev --deltas 0.02,0.05,0.1 --unavail 0.3 --out runs/O_off_dyn30_tpa.csv

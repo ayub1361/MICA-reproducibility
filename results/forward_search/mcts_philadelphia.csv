@@ -1,0 +1,6 @@
+city,policy,budget,n_groups,irrecoverability,intervention_rate,median_decision_ms,irrecoverability_min,irrecoverability_max
+Philadelphia,vista,,110,0.0,0.0432,171.3551,,
+Philadelphia,horizon_maxmin,,110,0.0,0.2705,92.9861,,
+Philadelphia,mcts,20.0,110,0.1091,0.0159,5.0117,0.1,0.1182
+Philadelphia,mcts,100.0,110,0.0273,0.2341,9.2466,0.0182,0.0545
+Philadelphia,mcts,500.0,110,0.0091,0.3091,26.4,0.0,0.0091

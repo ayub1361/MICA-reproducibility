@@ -1,0 +1,7 @@
+Section,Study,Population,Calibration,Role
+"6.1, 6.2 (Table 4, Table S11)","confirmatory, 29 policies","Google Local, 480 user-disjoint groups per city","disjoint-unit, city-restricted",primary result
+"6, opening paragraphs (Table S6)",margin sweep,Yelp evaluation half,six declared σ values,margin dependence
+"6.3 (Table 5, Table S5)",replication,"Yelp evaluation half, user-disjoint roster, or full roster (2021 window)","confirmatory, recalibrated per cell, or fixed σ","replication, unpaired"
+"6.4 (Table 6, Tables S12–S13)",revealed availability,"Google Local, 480 user-disjoint groups per city; Yelp evaluation half",confirmatory,forecast pools
+"6.5 (Table 7, Table S8)",cost of the guarantee,"Google Local, 480 or 240 user-disjoint groups per city; Yelp evaluation half","confirmatory (Table 7), fixed σ (Table S8)",cost and its determinants
+"6.6 (Table 8, Fig. 5)",computational cost and scale,Yelp Philadelphia evaluation half,confirmatory; fixed σ for graph degree,cost and validated range

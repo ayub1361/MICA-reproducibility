@@ -1,0 +1,13 @@
+Policy,Irrecoverability (95% CI),Contract,Worst-member cov.,Intervention,Base loss,p vs. MICA (Holm)
+Philadelphia (n = 480),,,,,,
+MICA,"0.000 [0, 0.008]",1.000,0.845,0.098,0.028,—
+Horizon control,"0.000 [0, 0.008]",1.000,0.877,0.339,0.065,—
+Weighted deficit (best decision-time),"0.071 [0.051, 0.097]",0.908,0.841,0.281,0.067,< 1e-9
+"LT-Prop, utility (best published)","0.094 [0.071, 0.123]",0.823,0.834,0.193,0.021,< 1e-12
+Unfiltered base,"0.171 [0.140, 0.207]",0.696,0.816,0.000,0.000,< 1e-23
+Tampa (n = 480),,,,,,
+MICA,"0.000 [0, 0.008]",1.000,0.857,0.077,0.019,—
+Horizon control,"0.000 [0, 0.008]",1.000,0.891,0.335,0.054,—
+Weighted deficit (best decision-time),"0.077 [0.056, 0.104]",0.904,0.854,0.266,0.055,< 1e-10
+"LT-Prop, utility (best published)","0.100 [0.076, 0.130]",0.831,0.847,0.214,0.019,< 1e-13
+Unfiltered base,"0.140 [0.111, 0.173]",0.748,0.833,0.000,0.000,< 1e-18

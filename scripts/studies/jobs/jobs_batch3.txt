@@ -1,0 +1,24 @@
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Philadelphia --slack 0.41582 --policies base,mica,control --deltas 0.05,0.1 --eval-mf data/mf/eval_yelp --out runs/A2_static416_yelp_phl.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Tampa --slack 0.41582 --policies base,mica,control --deltas 0.05,0.1 --eval-mf data/mf/eval_yelp --out runs/A2_static416_yelp_tpa.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Philadelphia --members 4 --slack 0.0 --policies base,mica,control --out runs/V_n4_phl.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Philadelphia --members 5 --slack 0.0606826 --policies base,mica,control --out runs/V_n5_phl.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Tampa --members 4 --slack 0.3265614 --policies base,mica,control --out runs/V_n4_tpa.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Tampa --members 5 --slack 0.4046088 --policies base,mica,control --out runs/V_n5_tpa.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Philadelphia --rho 0.7 --slack 0.0 --policies base,mica,control --out runs/V_rho070_phl.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Philadelphia --rho 0.8 --slack 0.0 --policies base,mica,control --out runs/V_rho080_phl.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Philadelphia --rho 0.95 --slack 0.0 --policies base,mica,control --out runs/V_rho095_phl.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Tampa --rho 0.7 --slack 0.145255 --policies base,mica,control --out runs/V_rho070_tpa.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Tampa --rho 0.8 --slack 0.145255 --policies base,mica,control --out runs/V_rho080_tpa.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Tampa --rho 0.95 --slack 0.145255 --policies base,mica,control --out runs/V_rho095_tpa.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Philadelphia --horizon 5 --slack 0.0 --limit 120 --policies base,mica,mica_fast,control --out runs/S_T5_phl.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Philadelphia --horizon 6 --slack 0.0 --limit 120 --policies base,mica,mica_fast,control --out runs/S_T6_phl.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Philadelphia --horizon 7 --slack 0.0 --limit 120 --policies base,mica,mica_fast,control --out runs/S_T7_phl.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Philadelphia --pool-size 30 --slack 0.0 --limit 120 --policies base,mica,mica_fast,control --out runs/S_m30_phl.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Philadelphia --pool-size 50 --slack 0.0 --limit 120 --policies base,mica,mica_fast,control --out runs/S_m50_phl.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Philadelphia --horizon 7 --pool-size 50 --slack 0.0 --limit 60 --policies base,mica,mica_fast,control --out runs/S_T7m50_phl.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Philadelphia --slack 0.0 --policies mica_rob --unavail 0.2 --rob-S 8 --out runs/R_rob_dyn20_phl.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Tampa --slack 0.145255 --policies mica_rob --unavail 0.2 --rob-S 8 --out runs/R_rob_dyn20_tpa.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Philadelphia --slack 0.0 --policies mica_rob --unavail 0.3 --rob-S 8 --out runs/R_rob_dyn30_phl.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Tampa --slack 0.145255 --policies mica_rob --unavail 0.3 --rob-S 8 --out runs/R_rob_dyn30_tpa.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Philadelphia --slack 0.0 --policies mica_rob --unavail 0.1 --rob-S 8 --out runs/R_rob_dyn10_phl.csv
+python3 scripts/studies/study_sim.py --processed-dir data/processed --model-dir models --city Tampa --slack 0.145255 --policies mica_rob --unavail 0.1 --rob-S 8 --out runs/R_rob_dyn10_tpa.csv

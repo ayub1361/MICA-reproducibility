@@ -1,0 +1,6 @@
+city,policy,budget,n_groups,irrecoverability,intervention_rate,median_decision_ms,irrecoverability_min,irrecoverability_max
+Tampa,vista,,109,0.0,0.0642,103.5968,,
+Tampa,horizon_maxmin,,109,0.0,0.3693,45.2869,,
+Tampa,mcts,20.0,109,0.0917,0.0138,2.0436,0.0917,0.1009
+Tampa,mcts,100.0,109,0.0092,0.2317,3.8332,0.0,0.0183
+Tampa,mcts,500.0,109,0.0,0.344,11.1967,0.0,0.0

@@ -1,0 +1,9 @@
+city,model,star_order,visit_auc,kendall,base_irrec,mica_irrec,mica_interv,control_interv,ratio
+philadelphia,eq13,0.5555,0.5432,0.4714,0.1708,0.0,0.098,0.339,3.46
+philadelphia,A1_mf_rating,0.6831,0.5145,0.975,0.0,0.0,0.0,0.0703,
+philadelphia,A2_mf_minmax,0.683,0.5138,0.9867,0.0,0.0,0.0,0.0708,
+philadelphia,A3_bpr_minmax,0.5621,0.709,0.5001,0.0438,0.0,0.0146,0.2052,14.0714
+tampa,eq13,0.5509,0.5315,0.4716,0.1396,0.0,0.077,0.335,4.38
+tampa,A1_mf_rating,0.6735,0.528,0.9766,0.0,0.0,0.0,0.1214,
+tampa,A2_mf_minmax,0.6738,0.5276,0.9845,0.0042,0.0,0.001,0.1203,115.5
+tampa,A3_bpr_minmax,0.523,0.6399,0.5458,0.0125,0.0,0.0047,0.2083,44.4444

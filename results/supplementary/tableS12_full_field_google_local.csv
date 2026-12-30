@@ -1,0 +1,30 @@
+Policy,Family,Phl irrec.,Phl interv.,Tpa irrec.,Tpa interv.
+horizon max-min control,control,0.000,0.339,0.000,0.335
+MICA,ours,0.000,0.098,0.000,0.077
+weighted-deficit,control,0.071,0.281,0.077,0.266
+LT-Prop (utility),OSF,0.094,0.193,0.100,0.214
+CVaR-DRO,DRO,0.098,0.349,0.113,0.346
+CVaR-DRO (tail),DRO,0.104,0.188,0.104,0.180
+EP-FuzzDA (with memory),OSF,0.108,0.225,0.100,0.246
+LT-Prop (fairness),OSF,0.113,0.229,0.102,0.258
+greedy leximin,classical,0.146,0.448,0.121,0.430
+SDAA,OSF,0.146,0.180,0.127,0.195
+average-without-misery,classical,0.167,0.021,0.131,0.031
+multiplicative,classical,0.169,0.079,0.142,0.082
+utilitarian (unfiltered base),classical,0.171,0.000,0.140,0.000
+Group-DRO,DRO,0.171,0.001,0.140,0.000
+Smoothed-DRO,DRO,0.171,0.000,0.140,0.000
+EP-FuzzDA,OSF,0.198,0.197,0.152,0.215
+alternating,control,0.202,0.471,0.192,0.464
+eager reserve,control,0.202,0.436,0.192,0.419
+flat reserve,control,0.204,0.241,0.190,0.241
+most pleasure,classical,0.231,0.293,0.260,0.326
+GFAR,OSF,0.265,0.368,0.231,0.348
+Borda,classical,0.265,0.370,0.231,0.352
+least misery,classical,0.310,0.494,0.246,0.503
+ADAPT-FaDJO (w = 0),reconstructed,0.358,0.511,0.421,0.501
+ADAPT-FaDJO (w = 1),reconstructed,0.485,0.625,0.550,0.649
+ADAPT-DiGSFO,reconstructed,0.510,0.615,0.579,0.611
+ADAPT-FaDJO (w = 0.5),reconstructed,0.660,0.690,0.756,0.700
+proportional share,control,0.744,0.838,0.760,0.849
+random,control,0.887,0.907,0.894,0.912
